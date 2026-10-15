@@ -1,0 +1,22 @@
+{
+  "chromosome": [
+    0.1995154439682133,
+    0.9421131105064978,
+    0.499895813687647,
+    0.0,
+    0.6291081515397092,
+    0.4335329020713688
+  ],
+  "genes": {
+    "goal_progress": 0.1995154439682133,
+    "resource_preference": 0.9421131105064978,
+    "hazard_avoidance": 0.499895813687647,
+    "movement_cost": 0.0,
+    "revisit_penalty": 0.6291081515397092,
+    "future_mobility": 0.4335329020713688
+  },
+  "meta": {
+    "difficulty": "medium",
+    "train_fitness": 59.63458994708995
+  }
+}
