@@ -1,0 +1,23 @@
+{
+  "chromosome": [
+    0.14231196564609985,
+    0.8493786151483251,
+    0.19071022771866303,
+    0.43288451431193464,
+    0.681168912290148,
+    0.0
+  ],
+  "genes": {
+    "goal_progress": 0.14231196564609985,
+    "resource_preference": 0.8493786151483251,
+    "hazard_avoidance": 0.19071022771866303,
+    "movement_cost": 0.43288451431193464,
+    "revisit_penalty": 0.681168912290148,
+    "future_mobility": 0.0
+  },
+  "meta": {
+    "ga_seed": 7,
+    "train_fitness": 97.1686507936508,
+    "selection": "best training fitness among seeds (no test data used)"
+  }
+}

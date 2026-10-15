@@ -1,0 +1,56 @@
+{
+  "name": "full",
+  "difficulty": "medium",
+  "env": {
+    "width": 15,
+    "height": 15,
+    "wall_density": 0.22,
+    "hazard_density": 0.1,
+    "rough_density": 0.08,
+    "n_energy": 8,
+    "max_energy": 35,
+    "start_energy": 16,
+    "max_health": 3,
+    "move_cost": 1,
+    "rough_cost": 2,
+    "hazard_damage": 1,
+    "energy_value": 12,
+    "max_steps": null,
+    "step_budget_factor": 3,
+    "min_goal_distance": 12,
+    "observation_radius": 2
+  },
+  "policy": {
+    "gene_low": 0.0,
+    "gene_high": 1.0,
+    "goal_distance_mode": "manhattan",
+    "use_safety_rules": true,
+    "revisit_cap": 3
+  },
+  "fitness": {
+    "w_success": 100.0,
+    "w_energy": 20.0,
+    "w_resource": 10.0,
+    "w_steps": 20.0,
+    "w_damage": 30.0,
+    "mode": "weighted"
+  },
+  "ga": {
+    "population_size": 30,
+    "generations": 25,
+    "tournament_size": 3,
+    "crossover_prob": 0.8,
+    "crossover_type": "uniform",
+    "mutation_prob": 0.2,
+    "mutation_sigma": 0.15,
+    "elitism": 2,
+    "patience": null,
+    "target_fitness": null,
+    "seed": 0
+  },
+  "n_train": 8,
+  "n_val": 8,
+  "n_test": 16,
+  "scenario_seed": 42,
+  "n_ga_seeds": 10
+}

@@ -1,0 +1,315 @@
+{
+  "policies": {
+    "astar_steps": {
+      "n_episodes": 16,
+      "n_scenarios": 16,
+      "fitness": {
+        "n": 16,
+        "mean": 84.7710193452381,
+        "std": 30.35055685815765,
+        "median": 88.47619047619047,
+        "min": -23.555555555555557,
+        "max": 106.36111111111111,
+        "ci95_low": 68.49462890624999,
+        "ci95_high": 95.71170944940476
+      },
+      "success_rate": {
+        "n": 16,
+        "mean": 0.9375,
+        "std": 0.25,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.8125,
+        "ci95_high": 1.0
+      },
+      "mean_steps": 14.4375,
+      "mean_remaining_energy": 8.1875,
+      "mean_damage": 1.125,
+      "mean_resource_fraction": 0.080078125,
+      "mean_runtime_s": 0.001138230437504717,
+      "failures": 0,
+      "components": {
+        "S": 0.9375,
+        "e": 0.23392857142857143,
+        "r": 0.080078125,
+        "p": 0.16041666666666665,
+        "d": 0.375
+      }
+    },
+    "astar_survival": {
+      "n_episodes": 16,
+      "n_scenarios": 16,
+      "fitness": {
+        "n": 16,
+        "mean": 95.87785218253968,
+        "std": 27.593969287800466,
+        "median": 104.66269841269842,
+        "min": -3.333333333333333,
+        "max": 117.1845238095238,
+        "ci95_low": 81.41161954365079,
+        "ci95_high": 105.26108010912698
+      },
+      "success_rate": {
+        "n": 16,
+        "mean": 0.9375,
+        "std": 0.25,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.8125,
+        "ci95_high": 1.0
+      },
+      "mean_steps": 15.4375,
+      "mean_remaining_energy": 11.9375,
+      "mean_damage": 0.25,
+      "mean_resource_fraction": 0.12369791666666666,
+      "mean_runtime_s": 0.0015083241250124502,
+      "failures": 0,
+      "components": {
+        "S": 0.9375,
+        "e": 0.3410714285714286,
+        "r": 0.12369791666666666,
+        "p": 0.17152777777777778,
+        "d": 0.08333333333333333
+      }
+    },
+    "fixed_rule": {
+      "n_episodes": 16,
+      "n_scenarios": 16,
+      "fitness": {
+        "n": 16,
+        "mean": 82.40600198412699,
+        "std": 47.775590650003764,
+        "median": 103.32242063492063,
+        "min": -29.0,
+        "max": 117.1845238095238,
+        "ci95_low": 58.6256820436508,
+        "ci95_high": 103.69935515873014
+      },
+      "success_rate": {
+        "n": 16,
+        "mean": 0.8125,
+        "std": 0.4031128874149275,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.625,
+        "ci95_high": 1.0
+      },
+      "mean_steps": 23.9375,
+      "mean_remaining_energy": 14.75,
+      "mean_damage": 0.4375,
+      "mean_resource_fraction": 0.2421875,
+      "mean_runtime_s": 0.001702024687517678,
+      "failures": 0,
+      "components": {
+        "S": 0.8125,
+        "e": 0.4214285714285714,
+        "r": 0.2421875,
+        "p": 0.2659722222222222,
+        "d": 0.14583333333333331
+      }
+    },
+    "ga": {
+      "n_episodes": 160,
+      "n_scenarios": 16,
+      "fitness": {
+        "n": 16,
+        "mean": 77.14311135912699,
+        "std": 46.51999739058155,
+        "median": 96.77058531746032,
+        "min": -25.173412698412697,
+        "max": 115.83333333333333,
+        "ci95_low": 53.88542751736111,
+        "ci95_high": 97.1594373139881
+      },
+      "success_rate": {
+        "n": 16,
+        "mean": 0.78125,
+        "std": 0.39195025194532024,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "ci95_low": 0.59375,
+        "ci95_high": 0.9562499999999999
+      },
+      "mean_steps": 21.6875,
+      "mean_remaining_energy": 15.53125,
+      "mean_damage": 0.73125,
+      "mean_resource_fraction": 0.2271484375,
+      "mean_runtime_s": 0.0038132486687587177,
+      "failures": 0,
+      "components": {
+        "S": 0.78125,
+        "e": 0.4439285714285715,
+        "r": 0.2271484375,
+        "p": 0.24097222222222223,
+        "d": 0.24375
+      }
+    },
+    "random": {
+      "n_episodes": 16,
+      "n_scenarios": 16,
+      "fitness": {
+        "n": 16,
+        "mean": -13.65451388888889,
+        "std": 10.642995381679185,
+        "median": -9.041666666666666,
+        "min": -27.805555555555554,
+        "max": -2.8888888888888884,
+        "ci95_low": -18.638932291666666,
+        "ci95_high": -8.888758680555556
+      },
+      "success_rate": {
+        "n": 16,
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "mean_steps": 23.125,
+      "mean_remaining_energy": -0.125,
+      "mean_damage": 0.9375,
+      "mean_resource_fraction": 0.0859375,
+      "mean_runtime_s": 0.0015327473124813196,
+      "failures": 0,
+      "components": {
+        "S": 0.0,
+        "e": 0.0,
+        "r": 0.0859375,
+        "p": 0.2569444444444444,
+        "d": 0.3125
+      }
+    }
+  },
+  "paired_fitness_ga_vs": {
+    "random": {
+      "name_a": "ga",
+      "name_b": "random",
+      "n": 16,
+      "mean_a": 77.14311135912699,
+      "mean_b": -13.65451388888889,
+      "mean_diff": 90.79762524801588,
+      "ci95_low": 66.95822653149803,
+      "ci95_high": 112.10475833953373,
+      "cohen_d": 1.8651460291828574,
+      "wins": 13,
+      "ties": 0,
+      "losses": 3,
+      "sign_test_p": 0.021270751953125
+    },
+    "fixed_rule": {
+      "name_a": "ga",
+      "name_b": "fixed_rule",
+      "n": 16,
+      "mean_a": 77.14311135912699,
+      "mean_b": 82.40600198412699,
+      "mean_diff": -5.262890624999997,
+      "ci95_low": -10.534924045138885,
+      "ci95_high": -0.4680853174603165,
+      "cohen_d": -0.4781679906439321,
+      "wins": 5,
+      "ties": 1,
+      "losses": 10,
+      "sign_test_p": 0.3017578125
+    },
+    "astar_steps": {
+      "name_a": "ga",
+      "name_b": "astar_steps",
+      "n": 16,
+      "mean_a": 77.14311135912699,
+      "mean_b": 84.7710193452381,
+      "mean_diff": -7.62790798611111,
+      "ci95_low": -25.248098338293648,
+      "ci95_high": 6.968098493303572,
+      "cohen_d": -0.2193839005067718,
+      "wins": 7,
+      "ties": 0,
+      "losses": 9,
+      "sign_test_p": 0.803619384765625
+    },
+    "astar_survival": {
+      "name_a": "ga",
+      "name_b": "astar_survival",
+      "n": 16,
+      "mean_a": 77.14311135912699,
+      "mean_b": 95.87785218253968,
+      "mean_diff": -18.734740823412697,
+      "ci95_low": -37.17873480902778,
+      "ci95_high": -3.710158575148813,
+      "cohen_d": -0.5120167595249451,
+      "wins": 4,
+      "ties": 0,
+      "losses": 12,
+      "sign_test_p": 0.076812744140625
+    }
+  },
+  "paired_success_ga_vs": {
+    "random": {
+      "name_a": "ga",
+      "name_b": "random",
+      "n": 16,
+      "mean_a": 0.78125,
+      "mean_b": 0.0,
+      "mean_diff": 0.78125,
+      "ci95_low": 0.59375,
+      "ci95_high": 0.9562499999999999,
+      "cohen_d": 1.9932376522849888,
+      "wins": 13,
+      "ties": 3,
+      "losses": 0,
+      "sign_test_p": 0.000244140625
+    },
+    "fixed_rule": {
+      "name_a": "ga",
+      "name_b": "fixed_rule",
+      "n": 16,
+      "mean_a": 0.78125,
+      "mean_b": 0.8125,
+      "mean_diff": -0.031249999999999993,
+      "ci95_low": -0.062499999999999986,
+      "ci95_high": -0.006249999999999999,
+      "cohen_d": -0.5190342490858748,
+      "wins": 0,
+      "ties": 12,
+      "losses": 4,
+      "sign_test_p": 0.125
+    },
+    "astar_steps": {
+      "name_a": "ga",
+      "name_b": "astar_steps",
+      "n": 16,
+      "mean_a": 0.78125,
+      "mean_b": 0.9375,
+      "mean_diff": -0.15625,
+      "ci95_low": -0.3375,
+      "ci95_high": -0.024999999999999994,
+      "cohen_d": -0.4669730461472707,
+      "wins": 0,
+      "ties": 10,
+      "losses": 6,
+      "sign_test_p": 0.03125
+    },
+    "astar_survival": {
+      "name_a": "ga",
+      "name_b": "astar_survival",
+      "n": 16,
+      "mean_a": 0.78125,
+      "mean_b": 0.9375,
+      "mean_diff": -0.15625000000000003,
+      "ci95_low": -0.33125000000000004,
+      "ci95_high": -0.024999999999999994,
+      "cohen_d": -0.46697304614727075,
+      "wins": 0,
+      "ties": 10,
+      "losses": 6,
+      "sign_test_p": 0.03125
+    }
+  },
+  "n_ga_seeds": 10,
+  "n_test_scenarios": 16
+}

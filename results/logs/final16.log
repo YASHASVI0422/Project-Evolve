@@ -1,0 +1,185 @@
+[    0.0s] training 10 GA seeds (shared by A/C/D/E)
+[   53.5s]   GA[full] seed=0: best train fitness 84.5 (success 0.88) in 53.5s, 25 gens, stop=generations
+[  116.8s]   GA[full] seed=1: best train fitness 88.7 (success 0.94) in 63.2s, 25 gens, stop=generations
+[  172.8s]   GA[full] seed=2: best train fitness 89.8 (success 0.94) in 56.1s, 25 gens, stop=generations
+[  227.2s]   GA[full] seed=3: best train fitness 89.4 (success 0.94) in 54.4s, 25 gens, stop=generations
+[  288.2s]   GA[full] seed=4: best train fitness 89.7 (success 0.94) in 60.9s, 25 gens, stop=generations
+[  355.8s]   GA[full] seed=5: best train fitness 86.6 (success 0.88) in 67.6s, 25 gens, stop=generations
+[  427.7s]   GA[full] seed=6: best train fitness 84.8 (success 0.81) in 71.9s, 25 gens, stop=generations
+[  484.4s]   GA[full] seed=7: best train fitness 90.4 (success 0.94) in 56.7s, 25 gens, stop=generations
+[  549.1s]   GA[full] seed=8: best train fitness 85.0 (success 0.81) in 64.7s, 25 gens, stop=generations
+[  621.2s]   GA[full] seed=9: best train fitness 84.5 (success 0.81) in 72.1s, 25 gens, stop=generations
+[  621.2s] [A] training 10 GA seeds on 16 training maps
+[  621.2s] [A] evaluating on 24 held-out test maps
+[  622.8s] [B] variant full
+[  676.9s]   GA[full] seed=0: best train fitness 84.5 (success 0.88) in 54.1s, 25 gens, stop=generations
+[  738.9s]   GA[full] seed=1: best train fitness 88.7 (success 0.94) in 62.0s, 25 gens, stop=generations
+[  796.9s]   GA[full] seed=2: best train fitness 89.8 (success 0.94) in 58.0s, 25 gens, stop=generations
+[  854.2s]   GA[full] seed=3: best train fitness 89.4 (success 0.94) in 57.4s, 25 gens, stop=generations
+[  912.7s]   GA[full] seed=4: best train fitness 89.7 (success 0.94) in 58.4s, 25 gens, stop=generations
+[  912.8s] [B] variant no_crossover
+[  967.6s]   GA[no_crossover] seed=0: best train fitness 88.6 (success 0.94) in 54.8s, 25 gens, stop=generations
+[ 1027.9s]   GA[no_crossover] seed=1: best train fitness 82.6 (success 0.81) in 60.3s, 25 gens, stop=generations
+[ 1084.5s]   GA[no_crossover] seed=2: best train fitness 82.8 (success 0.88) in 56.6s, 25 gens, stop=generations
+[ 1136.2s]   GA[no_crossover] seed=3: best train fitness 89.5 (success 0.94) in 51.7s, 25 gens, stop=generations
+[ 1182.9s]   GA[no_crossover] seed=4: best train fitness 84.3 (success 0.88) in 46.7s, 25 gens, stop=generations
+[ 1183.1s] [B] variant no_mutation
+[ 1198.2s]   GA[no_mutation] seed=0: best train fitness 70.0 (success 0.75) in 15.1s, 25 gens, stop=generations
+[ 1215.9s]   GA[no_mutation] seed=1: best train fitness 80.3 (success 0.88) in 17.7s, 25 gens, stop=generations
+[ 1228.0s]   GA[no_mutation] seed=2: best train fitness 78.8 (success 0.88) in 12.1s, 25 gens, stop=generations
+[ 1238.8s]   GA[no_mutation] seed=3: best train fitness 79.7 (success 0.88) in 10.8s, 25 gens, stop=generations
+[ 1251.0s]   GA[no_mutation] seed=4: best train fitness 89.2 (success 0.94) in 12.2s, 25 gens, stop=generations
+[ 1251.1s] [B] variant no_elitism
+[ 1308.0s]   GA[no_elitism] seed=0: best train fitness 84.5 (success 0.88) in 56.9s, 25 gens, stop=generations
+[ 1365.2s]   GA[no_elitism] seed=1: best train fitness 84.4 (success 0.88) in 57.2s, 25 gens, stop=generations
+[ 1422.8s]   GA[no_elitism] seed=2: best train fitness 89.1 (success 0.94) in 57.5s, 25 gens, stop=generations
+[ 1478.9s]   GA[no_elitism] seed=3: best train fitness 84.4 (success 0.88) in 56.2s, 25 gens, stop=generations
+[ 1538.6s]   GA[no_elitism] seed=4: best train fitness 86.8 (success 0.94) in 59.7s, 25 gens, stop=generations
+[ 1538.8s] [C] random search seed=0, budget=750 evaluations
+[ 1591.3s] [C] random search seed=1, budget=750 evaluations
+[ 1639.9s] [C] random search seed=2, budget=750 evaluations
+[ 1691.6s] [C] random search seed=3, budget=750 evaluations
+[ 1742.8s] [C] random search seed=4, budget=750 evaluations
+[ 1795.9s] [C] random search seed=5, budget=750 evaluations
+[ 1849.5s] [C] random search seed=6, budget=750 evaluations
+[ 1903.1s] [C] random search seed=7, budget=750 evaluations
+[ 1955.8s] [C] random search seed=8, budget=750 evaluations
+[ 2009.0s] [C] random search seed=9, budget=750 evaluations
+[ 2062.5s] [D] train
+[ 2063.3s] [D] val
+[ 2063.7s] [D] test
+[ 2064.8s] [D] unseen difficulty easy
+[ 2065.7s] [D] unseen difficulty hard
+[ 2067.6s] [E] scarcity
+[ 2069.0s] [E] more_hazards
+[ 2070.6s] [E] low_start_energy
+[ 2072.0s] [E] new_layouts
+[ 2073.8s] [F] population_size=15
+[ 2128.2s]   GA[population_size=15] seed=0: best train fitness 82.0 (success 0.88) in 54.4s, 50 gens, stop=generations
+[ 2180.6s]   GA[population_size=15] seed=1: best train fitness 74.8 (success 0.81) in 52.4s, 50 gens, stop=generations
+[ 2236.1s]   GA[population_size=15] seed=2: best train fitness 90.1 (success 0.94) in 55.5s, 50 gens, stop=generations
+[ 2291.6s]   GA[population_size=15] seed=3: best train fitness 90.3 (success 0.94) in 55.5s, 50 gens, stop=generations
+[ 2344.3s]   GA[population_size=15] seed=4: best train fitness 84.2 (success 0.88) in 52.7s, 50 gens, stop=generations
+[ 2344.5s] [F] population_size=30
+[ 2398.5s]   GA[population_size=30] seed=0: best train fitness 84.5 (success 0.88) in 53.9s, 25 gens, stop=generations
+[ 2461.4s]   GA[population_size=30] seed=1: best train fitness 88.7 (success 0.94) in 62.9s, 25 gens, stop=generations
+[ 2521.5s]   GA[population_size=30] seed=2: best train fitness 89.8 (success 0.94) in 60.1s, 25 gens, stop=generations
+[ 2578.1s]   GA[population_size=30] seed=3: best train fitness 89.4 (success 0.94) in 56.6s, 25 gens, stop=generations
+[ 2641.6s]   GA[population_size=30] seed=4: best train fitness 89.7 (success 0.94) in 63.5s, 25 gens, stop=generations
+[ 2641.9s] [F] population_size=60
+[ 2699.8s]   GA[population_size=60] seed=0: best train fitness 88.8 (success 0.94) in 57.8s, 12 gens, stop=generations
+[ 2760.1s]   GA[population_size=60] seed=1: best train fitness 88.5 (success 0.94) in 60.3s, 12 gens, stop=generations
+[ 2813.8s]   GA[population_size=60] seed=2: best train fitness 81.3 (success 0.88) in 53.7s, 12 gens, stop=generations
+[ 2877.7s]   GA[population_size=60] seed=3: best train fitness 84.2 (success 0.81) in 64.0s, 12 gens, stop=generations
+[ 2935.8s]   GA[population_size=60] seed=4: best train fitness 90.3 (success 0.94) in 58.0s, 12 gens, stop=generations
+[ 2936.0s] [F] mutation_prob=0.05
+[ 2965.4s]   GA[mutation_prob=0.05] seed=0: best train fitness 82.9 (success 0.88) in 29.4s, 25 gens, stop=generations
+[ 3005.7s]   GA[mutation_prob=0.05] seed=1: best train fitness 83.8 (success 0.81) in 40.3s, 25 gens, stop=generations
+[ 3050.5s]   GA[mutation_prob=0.05] seed=2: best train fitness 84.5 (success 0.81) in 44.8s, 25 gens, stop=generations
+[ 3087.1s]   GA[mutation_prob=0.05] seed=3: best train fitness 74.4 (success 0.75) in 36.6s, 25 gens, stop=generations
+[ 3131.9s]   GA[mutation_prob=0.05] seed=4: best train fitness 85.2 (success 0.81) in 44.8s, 25 gens, stop=generations
+[ 3132.0s] [F] mutation_prob=0.2
+[ 3187.8s]   GA[mutation_prob=0.2] seed=0: best train fitness 84.5 (success 0.88) in 55.8s, 25 gens, stop=generations
+[ 3257.7s]   GA[mutation_prob=0.2] seed=1: best train fitness 88.7 (success 0.94) in 69.9s, 25 gens, stop=generations
+[ 3330.6s]   GA[mutation_prob=0.2] seed=2: best train fitness 89.8 (success 0.94) in 72.8s, 25 gens, stop=generations
+[ 3405.9s]   GA[mutation_prob=0.2] seed=3: best train fitness 89.4 (success 0.94) in 75.4s, 25 gens, stop=generations
+[ 3483.9s]   GA[mutation_prob=0.2] seed=4: best train fitness 89.7 (success 0.94) in 77.9s, 25 gens, stop=generations
+[ 3484.3s] [F] mutation_prob=0.5
+[ 3558.9s]   GA[mutation_prob=0.5] seed=0: best train fitness 89.1 (success 0.94) in 74.7s, 25 gens, stop=generations
+[ 3628.9s]   GA[mutation_prob=0.5] seed=1: best train fitness 83.2 (success 0.88) in 70.0s, 25 gens, stop=generations
+[ 3703.2s]   GA[mutation_prob=0.5] seed=2: best train fitness 84.2 (success 0.81) in 74.3s, 25 gens, stop=generations
+[ 3770.7s]   GA[mutation_prob=0.5] seed=3: best train fitness 83.6 (success 0.81) in 67.5s, 25 gens, stop=generations
+[ 3830.6s]   GA[mutation_prob=0.5] seed=4: best train fitness 89.1 (success 0.94) in 59.9s, 25 gens, stop=generations
+[ 3830.7s] [F] tournament_size=2
+[ 3891.8s]   GA[tournament_size=2] seed=0: best train fitness 89.4 (success 0.94) in 61.0s, 25 gens, stop=generations
+[ 3953.7s]   GA[tournament_size=2] seed=1: best train fitness 84.8 (success 0.81) in 61.9s, 25 gens, stop=generations
+[ 4010.0s]   GA[tournament_size=2] seed=2: best train fitness 88.2 (success 0.94) in 56.3s, 25 gens, stop=generations
+[ 4064.0s]   GA[tournament_size=2] seed=3: best train fitness 86.1 (success 0.88) in 54.0s, 25 gens, stop=generations
+[ 4131.6s]   GA[tournament_size=2] seed=4: best train fitness 83.7 (success 0.81) in 67.6s, 25 gens, stop=generations
+[ 4131.9s] [F] tournament_size=3
+[ 4181.9s]   GA[tournament_size=3] seed=0: best train fitness 84.5 (success 0.88) in 50.0s, 25 gens, stop=generations
+[ 4238.7s]   GA[tournament_size=3] seed=1: best train fitness 88.7 (success 0.94) in 56.8s, 25 gens, stop=generations
+[ 4293.0s]   GA[tournament_size=3] seed=2: best train fitness 89.8 (success 0.94) in 54.3s, 25 gens, stop=generations
+[ 4344.7s]   GA[tournament_size=3] seed=3: best train fitness 89.4 (success 0.94) in 51.7s, 25 gens, stop=generations
+[ 4399.9s]   GA[tournament_size=3] seed=4: best train fitness 89.7 (success 0.94) in 55.3s, 25 gens, stop=generations
+[ 4400.1s] [F] tournament_size=6
+[ 4445.0s]   GA[tournament_size=6] seed=0: best train fitness 84.0 (success 0.88) in 44.9s, 25 gens, stop=generations
+[ 4500.8s]   GA[tournament_size=6] seed=1: best train fitness 84.6 (success 0.81) in 55.9s, 25 gens, stop=generations
+[ 4561.8s]   GA[tournament_size=6] seed=2: best train fitness 85.0 (success 0.81) in 60.9s, 25 gens, stop=generations
+[ 4611.0s]   GA[tournament_size=6] seed=3: best train fitness 76.6 (success 0.81) in 49.2s, 25 gens, stop=generations
+[ 4658.4s]   GA[tournament_size=6] seed=4: best train fitness 84.7 (success 0.88) in 47.4s, 25 gens, stop=generations
+
+=== A: GA vs baselines (held-out test maps) ===
+  astar_steps      success 0.75 [0.58,0.92]  fitness   64.9 [  43.9,  84.6]
+  astar_survival   success 0.83 [0.67,0.96]  fitness   84.0 [  66.4,  98.0]
+  fixed_rule       success 0.79 [0.62,0.96]  fitness   78.4 [  57.2,  96.6]
+  ga               success 0.78 [0.61,0.91]  fitness   75.9 [  54.1,  94.2]
+  random           success 0.00 [0.00,0.00]  fitness  -13.8 [ -17.9,  -9.6]
+  GA - random         diff   89.6 CI [  68.3, 108.3] d=1.77 W/T/L 20/0/4 sign p=0.002
+  GA - fixed_rule     diff   -2.5 CI [  -7.9,   2.8] d=-0.18 W/T/L 7/2/15 sign p=0.134
+  GA - astar_steps    diff   11.0 CI [  -5.8,  28.9] d=0.25 W/T/L 14/0/10 sign p=0.541
+  GA - astar_survival diff   -8.1 CI [ -27.6,  11.0] d=-0.17 W/T/L 11/1/12 sign p=1.000
+
+=== B: ablation (validation maps) ===
+  full             success 0.57 [0.25,0.88]  fitness   48.7 [  11.0,  83.9]
+  no_crossover     success 0.55 [0.28,0.80]  fitness   46.9 [  15.0,  78.4]
+  no_elitism       success 0.55 [0.25,0.88]  fitness   46.7 [  11.7,  81.7]
+  no_mutation      success 0.57 [0.23,0.85]  fitness   47.7 [  10.5,  81.8]
+
+=== C: GA vs random search, budget 750 (validation maps) ===
+  ga               success 0.53 [0.21,0.81]  fitness   46.0 [   9.6,  81.0]
+  random_search    success 0.50 [0.21,0.78]  fitness   42.8 [   8.3,  77.8]
+
+=== D: generalisation ===
+  astar_steps@easy     success 1.00 [1.00,1.00]  fitness  102.4 [  98.2, 106.4]
+  astar_steps@hard     success 0.25 [0.08,0.42]  fitness    6.1 [ -13.8,  26.9]
+  astar_survival@easy  success 1.00 [1.00,1.00]  fitness  107.1 [ 104.4, 109.9]
+  astar_survival@hard  success 0.42 [0.21,0.62]  fitness   38.3 [  17.2,  59.0]
+  fixed_rule@easy      success 1.00 [1.00,1.00]  fitness  107.6 [ 104.4, 110.2]
+  fixed_rule@hard      success 0.29 [0.12,0.46]  fitness   16.8 [  -2.7,  37.5]
+  ga@easy              success 1.00 [0.99,1.00]  fitness  109.1 [ 106.5, 111.6]
+  ga@hard              success 0.42 [0.27,0.56]  fitness   30.1 [  13.0,  47.3]
+  ga@test              success 0.78 [0.61,0.91]  fitness   75.9 [  54.1,  94.2]
+  ga@train             success 0.89 [0.74,0.99]  fitness   87.3 [  70.6,  99.5]
+  ga@val               success 0.53 [0.21,0.81]  fitness   46.0 [   9.6,  81.0]
+  random@easy          success 0.00 [0.00,0.00]  fitness  -12.0 [ -15.6,  -8.9]
+  random@hard          success 0.00 [0.00,0.00]  fitness  -17.0 [ -21.6, -12.3]
+
+=== E: robustness (test maps, perturbed rules) ===
+  -- scarcity
+     astar_steps      success 0.71 [0.50,0.88]  fitness   59.2 [  37.6,  78.9]
+     astar_survival   success 0.79 [0.62,0.92]  fitness   77.5 [  59.1,  93.0]
+     fixed_rule       success 0.62 [0.42,0.83]  fitness   60.7 [  38.3,  81.8]
+     ga               success 0.64 [0.48,0.80]  fitness   60.0 [  40.6,  78.5]
+     random           success 0.00 [0.00,0.00]  fitness  -12.1 [ -15.9,  -8.3]
+  -- more_hazards
+     astar_steps      success 0.62 [0.42,0.79]  fitness   44.0 [  20.6,  65.3]
+     astar_survival   success 0.71 [0.50,0.88]  fitness   66.5 [  43.8,  86.2]
+     fixed_rule       success 0.75 [0.58,0.92]  fitness   71.9 [  48.5,  92.0]
+     ga               success 0.69 [0.53,0.83]  fitness   63.0 [  41.6,  82.3]
+     random           success 0.00 [0.00,0.00]  fitness  -19.2 [ -23.1, -15.0]
+  -- low_start_energy
+     astar_steps      success 0.29 [0.12,0.50]  fitness   18.2 [  -1.8,  40.7]
+     astar_survival   success 0.46 [0.25,0.67]  fitness   45.2 [  24.1,  66.5]
+     fixed_rule       success 0.67 [0.46,0.83]  fitness   64.9 [  41.2,  86.1]
+     ga               success 0.69 [0.52,0.84]  fitness   66.2 [  45.1,  84.8]
+     random           success 0.00 [0.00,0.00]  fitness  -11.9 [ -15.8,  -7.8]
+  -- new_layouts
+     astar_steps      success 0.71 [0.54,0.88]  fitness   59.0 [  38.4,  78.6]
+     astar_survival   success 0.83 [0.67,0.96]  fitness   84.8 [  66.6, 100.1]
+     fixed_rule       success 0.58 [0.38,0.79]  fitness   54.2 [  32.3,  76.2]
+     ga               success 0.62 [0.48,0.76]  fitness   58.5 [  41.7,  76.3]
+     random           success 0.00 [0.00,0.00]  fitness  -19.7 [ -23.3, -16.0]
+
+=== F: hyper-parameter sensitivity (validation maps) ===
+  population_size=15     val fitness   46.3 [   9.2,  80.8] final diversity 0.071
+  population_size=30     val fitness   48.7 [  11.0,  83.9] final diversity 0.096
+  population_size=60     val fitness   45.8 [   9.8,  81.8] final diversity 0.152
+  mutation_prob=0.05   val fitness   42.3 [   7.9,  79.4] final diversity 0.026
+  mutation_prob=0.2    val fitness   48.7 [  11.0,  83.9] final diversity 0.096
+  mutation_prob=0.5    val fitness   47.6 [   9.0,  83.8] final diversity 0.174
+  tournament_size=2      val fitness   41.3 [  12.1,  74.1] final diversity 0.143
+  tournament_size=3      val fitness   48.7 [  11.0,  83.9] final diversity 0.096
+  tournament_size=6      val fitness   43.9 [   8.6,  79.5] final diversity 0.077
+
+All files written to results/full/final
